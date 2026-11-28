@@ -1,0 +1,24 @@
+# UR Fall raw videos (non-redistributable, ~4.2 GB)
+01_datos_crudos/urfall/adl/
+01_datos_crudos/urfall/caidas/
+# Frames derived from those videos (~731 MB, regenerate with scripts/extraer_fotogramas.py)
+02_fotogramas/
+# Pretrained weights, downloaded by ultralytics at runtime
+05_modelo/pesos/
+*.pt
+# Duplicated course helper archive
+00_documentacion/*.zip
+# Generated outputs
+07_resultados/*
+!07_resultados/.gitkeep
+08_entrega/*
+!08_entrega/.gitkeep
+# Python / notebooks noise
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.log
+Thumbs.db
+.DS_Store
